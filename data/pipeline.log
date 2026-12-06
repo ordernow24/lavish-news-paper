@@ -265222,3 +265222,20 @@
 2026-12-05 01:15:49,468 [DETECTOR] INFO: ===== Telegram send finished: {'en': False, 'hi': False} =====
 2026-12-05 01:15:49,469 [DETECTOR] INFO: Archived today's data to data/archive/2026-12-05 and reset pending/
 2026-12-05 01:15:49,469 [DETECTOR] INFO: ########## MIDNIGHT PUBLISH END ##########
+2026-12-06 00:28:29,779 [DETECTOR] INFO: ########## MIDNIGHT PUBLISH START ##########
+2026-12-06 00:28:29,779 [DETECTOR] INFO: ===== Detector recheck started =====
+2026-12-06 00:28:29,779 [DETECTOR] ERROR: Final recheck crashed: [Errno 2] No such file or directory: 'data/pending/national.json'
+2026-12-06 00:28:29,779 [DETECTOR] INFO: ===== PDF generation started =====
+2026-12-06 00:28:29,823 [DETECTOR] INFO: PDF built successfully: output/LAVISH_NEWS_ENGLISH_06-Dec-2026.pdf
+2026-12-06 00:28:29,840 [DETECTOR] INFO: PDF built successfully: output/LAVISH_NEWS_HINDI_06-Dec-2026.pdf
+2026-12-06 00:28:29,841 [DETECTOR] INFO: ===== PDF generation finished: {'en': 'output/LAVISH_NEWS_ENGLISH_06-Dec-2026.pdf', 'hi': 'output/LAVISH_NEWS_HINDI_06-Dec-2026.pdf'} =====
+2026-12-06 00:28:29,841 [DETECTOR] INFO: ===== Telegram send started =====
+2026-12-06 00:28:31,218 [DETECTOR] WARNING: Send failed (attempt 1): {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+2026-12-06 00:28:37,305 [DETECTOR] WARNING: Send failed (attempt 2): {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+2026-12-06 00:28:43,368 [DETECTOR] WARNING: Send failed (attempt 3): {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+2026-12-06 00:28:49,622 [DETECTOR] WARNING: Send failed (attempt 1): {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+2026-12-06 00:28:56,072 [DETECTOR] WARNING: Send failed (attempt 2): {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+2026-12-06 00:29:02,335 [DETECTOR] WARNING: Send failed (attempt 3): {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+2026-12-06 00:29:08,295 [DETECTOR] INFO: ===== Telegram send finished: {'en': False, 'hi': False} =====
+2026-12-06 00:29:08,295 [DETECTOR] INFO: Archived today's data to data/archive/2026-12-06 and reset pending/
+2026-12-06 00:29:08,295 [DETECTOR] INFO: ########## MIDNIGHT PUBLISH END ##########
